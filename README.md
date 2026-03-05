@@ -2,7 +2,7 @@
 
 A smart purchasing coordinator built with [Strands Agents SDK](https://github.com/strands-agents/sdk-typescript) and Amazon Bedrock. Demonstrates how RISEN-structured system prompts act as behavioral contracts in a multi-agent system — and how an orchestrator agent uses those contracts to route conditionally to the right specialists.
 
-Blog post: [Building Multi-Agent Systems with RISEN Prompts and Strands Agents](https://dev.to/gunnargrosch)
+Blog post: [Building Multi-Agent Systems with RISEN Prompts and Strands Agents](https://dev.to/gunnargrosch/building-multi-agent-systems-with-risen-prompts-and-strands-agents-52bd)
 
 ## How it works
 
