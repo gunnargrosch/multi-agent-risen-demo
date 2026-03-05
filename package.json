@@ -1,0 +1,22 @@
+{
+  "name": "multi-agent-risen-demo",
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "tsx src/run.ts",
+    "eval:routing": "tsx src/eval-routing.ts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@strands-agents/sdk": "^0.2.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.7.0",
+    "vitest": "^4.0.18"
+  }
+}
